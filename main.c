@@ -1,6 +1,6 @@
 #include <stdio.h>
-int main()
+int main(void)
 {
-    printf("Hello World! This is cella a memory allocator.\n");
-    return 0;
+	printf("Hello World! This is cella a memory allocator.\n");
+	return 0;
 }
